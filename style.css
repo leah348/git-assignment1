@@ -35,11 +35,26 @@ nav {
   background-image: url("https://images.unsplash.com/photo-1650772225641-8859e6104367?q=80&w=3862&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
 }
 .three {
-  background-image: url
-    (
-      "https://images.unsplash.com/photo-1609492168569-53f901811809?q=80&w=2475&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-    );
+  background-image: url("https://images.unsplash.com/photo-1609492168569-53f901811809?q=80&w=2475&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
 }
 .four {
-  background-image: url ("C:\Users\hema\tech edu\image\Sunflowers.avif");
+  background-image: url("./images/beach.avif");
+}
+
+.cta-box {
+  position: absolute;
+  bottom: 250px;
+  left: 100px;
+  background-color: red;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+button {
+  height: 20px;
+  width: 100px;
+  background-color: blueviolet;
+  color: wheat;
+  pedding: 20px;
+  margin: 1%;
 }
